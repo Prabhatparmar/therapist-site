@@ -1,0 +1,190 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #fafafa;
+  color: #2b2b2b;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+  color: #1f2f2d;
+}
+
+p {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 64px 20px;
+}
+
+.header {
+  background: #e7f1ee;
+  text-align: center;
+  padding: 32px 20px;
+}
+
+.header h1 {
+  font-size: 1.8rem;
+}
+
+.header p {
+  margin-top: 6px;
+  font-size: 0.95rem;
+  color: #355e5a;
+}
+
+.hero {
+  background: #ffffff;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.hero-text h2 {
+  font-size: 2rem;
+  max-width: 520px;
+}
+
+.hero-text p {
+  margin-top: 16px;
+  max-width: 480px;
+  color: #4a4a4a;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 28px;
+  background-color: #2f7f75;
+  color: #ffffff;
+  border: none;
+  padding: 14px 26px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #256c63;
+}
+
+.services {
+  background: #f4f7f6;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 1.15rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.about {
+  background: #ffffff;
+}
+
+.about h2 {
+  margin-bottom: 16px;
+}
+
+.about p {
+  max-width: 700px;
+  color: #4a4a4a;
+}
+
+.office {
+  background: #f9fbfa;
+}
+
+.office-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.office img {
+  width: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.07);
+}
+
+.office p {
+  margin-top: 10px;
+  max-width: 460px;
+  color: #4a4a4a;
+}
+
+.footer {
+  background: #2f2f2f;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .hero-grid,
+  .office-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-text h2 {
+    font-size: 1.7rem;
+  }
+
+  .hero-text p,
+  .office p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 48px 16px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
